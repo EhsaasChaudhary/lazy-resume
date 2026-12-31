@@ -1,0 +1,19 @@
+{
+  "name": "html-resume",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Editable HTML resume based on a PDF template, with one-command PDF export.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "preview": "node preview.mjs",
+    "pdf": "node generate-pdf.mjs",
+    "test": "node --test verify.test.mjs && node verify.mjs",
+    "verify": "node verify.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

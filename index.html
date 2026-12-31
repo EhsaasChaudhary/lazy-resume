@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-pages="2">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ehsaas Chaudhary — Full Stack Software and AI Engineer</title>
+  <meta name="description" content="Resume of Ehsaas Chaudhary, full stack software and AI engineer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="toolbar" role="toolbar" aria-label="Preview actions">
+    <span class="toolbar-label">Resume preview</span>
+    <button class="button button--ghost" type="button" data-print title="Open the browser print dialog and choose Save as PDF">Print / Save as PDF</button>
+    <a class="button" href="resume.pdf" download>Download PDF</a>
+  </div>
+
+  <main class="page" role="document">
+    <header class="header">
+      <h1 class="name">Ehsaas Chaudhary</h1>
+      <p class="role">Full Stack Software and AI Engineer</p>
+      <p class="contact">
+        <a href="tel:+918320046007">+91&nbsp;83200&nbsp;46007</a><span class="sep">|</span><a href="mailto:Ehsaaschaudhary2001@gmail.com">Ehsaaschaudhary2001@gmail.com</a><span class="sep">|</span>Rajkot, Gujarat<br>
+        <a href="https://linkedin.com/in/Ehsaas-Chaudhary">https://linkedin.com/in/Ehsaas-Chaudhary</a><span class="sep">|</span><a href="https://github.com/EhsaasChaudhary">https://github.com/EhsaasChaudhary</a>
+      </p>
+    </header>
+
+    <section class="section">
+      <h2>Summary</h2>
+      <p class="summary">Full-Stack Developer and AI Engineer with 2 years of experience building Python and JavaScript applications, AI-powered solutions, and developer tools. Experienced in Kubernetes tooling, AI automation - agent integrations, and infrastructure optimization. Active open-source contributor with a curious, growth-oriented mindset and a strong interest in exploring emerging technologies.</p>
+    </section>
+
+    <section class="section">
+      <h2>Work Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Full Stack Software and AI Engineer</h3>
+          <span class="entry-dates">Jan 2025 &ndash; Present</span>
+        </div>
+        <p class="entry-sub">Improwised Technologies</p>
+        <ul class="bullets">
+          <li><strong>Full-Stack Development &amp; AI-Powered Assessment:</strong> Developed Herbit's Vue.js frontend, FastAPI endpoints, and PostgreSQL schema, supporting 80&ndash;100 concurrent students during placement drives. Implemented AI-generated skill assessments in 30-question batches, with adaptive difficulty based on previous performance and difficulty-weighted scoring (1&ndash;3 points) for student evaluation.</li>
+          <li><strong>DevOps Tooling &amp; AI Agent Integration:</strong> Built ak-cli, a Go/Cobra CLI for DevOps engineers managing multi-cluster Kubernetes environments, with permission-scoped operations. Integrated the CLI with coding agents through a Python/FastMCP server, enabling multiple infrastructure operations from an agent. Developed it using TDD, with automated tests and linting in GitHub Actions.</li>
+          <li><strong>Infrastructure Optimization &amp; Customer Support:</strong> Optimized one of PubRev's web scrapers by replacing Playwright browser automation with direct site API calls, eliminating a dedicated Kubernetes node and reducing monthly scraper infrastructure costs by 20&ndash;30%. Resolved customer issues involving scraper reliability, site changes, and data quality.</li>
+          <li><strong>Developer Productivity &amp; Open-Source Maintenance:</strong> Automated recurring PubRev customer configuration updates using Python and OpenCode, reducing execution time from 5&ndash;10 minutes per customer to seconds. Customized OpenCode with project context, reusable skills, commands, and subagents, validating generated changes through manual checks, pre-commit hooks, automated tests, and PR reviews. Maintained <a href="https://github.com/Improwised/jovVix">jovVix</a> through contributor PR reviews, issue triage, and good-first-issue curation.</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Herbit &mdash; AI Placement and Skill Assessment</h3>
+          <span class="entry-dates">Developer - Internal Product</span>
+        </div>
+        <p class="entry-sub">Vue.js, FastAPI, PostgreSQL, LiteLLM</p>
+        <ul class="bullets">
+          <li>Built the Vue.js interface, FastAPI endpoints, and PostgreSQL schema for a platform used by 80&ndash;100 students at once during college placement drives.</li>
+          <li>Implemented AI question generation in 30-question batches from a predefined skills list, with model selection available in the user settings.</li>
+          <li>Built quiz logic that chooses the next question's difficulty from the previous score; reports compare students using difficulty-weighted 1&ndash;3 point scoring.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">PubRev &mdash; Review Scraping Platform</h3>
+          <span class="entry-dates"> On-call Engineer - Client Project</span>
+        </div>
+        <p class="entry-sub">Python, site APIs, Kubernetes, Playwright</p>
+        <ul class="bullets">
+          <li>Owned on-call support across 30 site-specific scrapers, handling customer tickets for scraper failures, site changes, resource allocation, and data quality.</li>
+          <li>Replaced Playwright with direct site API calls for one scraper, eliminating its dedicated Kubernetes node and cutting monthly scraper infrastructure costs by 20&ndash;30%.</li>
+          <li>Built a Python script callable manually or through OpenCode to update user details across configuration and code files in seconds instead of 5&ndash;10 minutes, 3&ndash;4 times weekly.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">ak-cli &amp; MCP Server &mdash; Kubernetes Operations</h3>
+          <span class="entry-dates">Developer - Internal Tool</span>
+        </div>
+        <p class="entry-sub">Go, Cobra, Python, FastMCP, GitHub Actions</p>
+        <ul class="bullets">
+          <li>Built ak-cli for 5 DevOps engineers to manage 3&ndash;4 Kubernetes clusters from terminal commands or coding agents.</li>
+          <li>Built a Python/FastMCP extension that exposes CLI commands to AI tools and groups multiple infrastructure tasks into a single tool call.</li>
+          <li>Used user-provided tokens to enforce each engineer's permissions; developed the CLI with TDD and Go tests run through GitHub Actions.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Sentinel &mdash; Gujarat Police Innovation Hackathon</h3>
+          <span class="entry-dates">Lead Engineer - Hackathon</span>
+        </div>
+        <p class="entry-sub">Python, YOLOv9, PaddleOCR, CPU-based video analytics</p>
+        <ul class="bullets">
+          <li>Built live video feed ingestion for a CPU-based CCTV surveillance platform.</li>
+          <li>Built number-plate detection and recognition using the YOLOv9 and PaddleOCR pipeline documented in the project archive.</li>
+          <li>Team placed among the top 150 of 1,500 submissions and was invited to present in Ahmedabad.</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Darshan University</h3>
+          <span class="entry-dates">2025</span>
+        </div>
+        <p class="entry-sub">B.Tech in Computer Science / Rajkot, Gujarat / CGPA 8.1</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Utkarsh School of Excellence</h3>
+          <span class="entry-dates">2020</span>
+        </div>
+        <p class="entry-sub">12th / Rajkot, Gujarat / 81%</p>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Masoom School</h3>
+          <span class="entry-dates">2018</span>
+        </div>
+        <p class="entry-sub">10th / Rajkot, Gujarat / 82%</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <ul class="bullets skills">
+        <li><span class="skill-label">Languages:</span> Python, Go, JavaScript, TypeScript, SQL, HTML/CSS</li>
+        <li><span class="skill-label">Frontend:</span> React, Vue.js, Next.js, Tailwind CSS</li>
+        <li><span class="skill-label">Backend:</span> FastAPI, Express.js, Node.js, REST APIs</li>
+        <li><span class="skill-label">AI &amp; Automation:</span> FastMCP, AI CLIs, automation scripts, small language models (Ollama, Gemma 3, Qwen), computer vision</li>
+        <li><span class="skill-label">Testing &amp; Practices:</span> Go testing, GitHub Actions, automated tests, test-driven development (TDD), Agile</li>
+        <li><span class="skill-label">Data:</span> PostgreSQL, MongoDB, SQL Server, IndexedDB</li>
+        <li><span class="skill-label">AI Coding Tools:</span> OpenCode, Kilo Code, Claude Code, Codex, GitHub Copilot</li>
+        <li><span class="skill-label">Tools:</span> Docker, Linux, Kubernetes (basics), Vercel, Git, GitHub, Playwright, LiteLLM</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    document.querySelector("[data-print]")?.addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
